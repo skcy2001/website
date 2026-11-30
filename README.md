@@ -4,11 +4,11 @@ Personal academic homepage for GitHub Pages. Plain HTML and CSS: no JavaScript, 
 
 ## Files
 
-- `index.html`: home page (photo, summary, about, CV link)
+- `index.html`: home page (About paragraph and photo)
 - `projects.html`, `publications.html`, `awards.html`, `contact.html`: one page per section
-- `styles.css`: the whole stylesheet (blue sidebar, text column, phone layout, print styles)
-- `assets/headshot.jpeg`: portrait shown in the header
-- `assets/CV_digital(4).pdf`: the CV linked from the page
+- `styles.css`: the whole stylesheet (blue sidebar, one Arial text size, phone layout, print styles)
+- `assets/headshot.jpeg`: portrait shown on the home page
+- `assets/CV_digital(4).pdf`: the CV linked from the sidebar
 - `.github/workflows/pages.yml`: deploys the site to GitHub Pages on every push to `main`
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
 
