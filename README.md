@@ -1,24 +1,21 @@
 # Academic Website
 
-Static personal academic website for GitHub Pages. No build step is required.
+Personal academic homepage for GitHub Pages. Plain HTML and CSS: no JavaScript, no build step, no external fonts or libraries.
 
 ## Files
 
-- `index.html`: page structure
-- `styles.css`: layout and visual styling
-- `data/site-data.json`: all editable website content
-- `data/images/`: editable image assets used by the site
-- `js/main.js`: application entrypoint
-- `js/site-data.js`: site data loading
-- `js/render-site.js`: DOM rendering
-- `js/theme.js`: theme toggle behavior
+- `index.html`: all of the page content, written directly as HTML
+- `styles.css`: the whole stylesheet (one text column, system serif fonts, print styles)
+- `assets/headshot.jpeg`: portrait shown in the header
+- `assets/CV_digital(4).pdf`: the CV linked from the page
+- `.github/workflows/pages.yml`: deploys the site to GitHub Pages on every push to `main`
+- `.nojekyll`: tells GitHub Pages to serve the files as they are
 
-## Customize
+## Editing
 
-1. Open `data/site-data.json`.
-2. Replace the placeholder values with your real name, department, bio, links, research areas, publications, and contact details.
-3. Replace files in `data/images/` if you want a different portrait or logo, and update their paths in `data/site-data.json` if needed.
-4. Put your CV PDF at `assets/cv.pdf`, or change `cv.href` in `data/site-data.json` to another file path.
+Edit `index.html` directly. Each section (About, Projects, Publications, Awards and recognitions, CV, Contact) is a `<section>` with plain headings, paragraphs and lists, so adding a project or paper means copying the block above it and changing the text.
+
+To replace the CV, put the new PDF in `assets/` and update the two links to it in `index.html` (search for `.pdf`).
 
 ## Local preview
 
@@ -32,12 +29,8 @@ Then visit `http://localhost:8000`.
 
 ## GitHub Pages
 
-This repo includes a GitHub Pages workflow in `.github/workflows/pages.yml`.
-
-1. Push the repo to GitHub.
-2. In GitHub, open `Settings > Pages`.
-3. Under `Build and deployment`, set `Source` to `GitHub Actions`.
-4. Wait for the `Deploy GitHub Pages` workflow on `main` to finish.
-5. Your project site will be available at `https://skcy2001.github.io/website/`.
+1. In GitHub, open `Settings > Pages`.
+2. Under `Build and deployment`, set `Source` to `GitHub Actions`.
+3. Push to `main`; the `Deploy GitHub Pages` workflow publishes the site to `https://skcy2001.github.io/website/`.
 
 If GitHub Actions is disabled for the repository, enable it first in `Settings > Actions`.

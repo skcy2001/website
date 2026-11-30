@@ -1,116 +1,172 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Academic Website</title>
-    <meta
-      name="description"
-      content="Personal academic website with research, publications, CV, and contact information."
-    />
-    <link rel="stylesheet" href="styles.css?v=18" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <header class="site-header">
-        <div class="header-topline">
-          <img
-            class="header-logo"
-            id="header-logo"
-            src="data/images/logo_UCLA_blue_boxed.svg"
-            alt="UCLA logo"
-          />
-          <a class="brand" href="#top" id="brand-name">Your Name</a>
-        </div>
-        <nav class="site-nav" aria-label="Primary">
-          <a href="#about">About</a>
-          <a href="#research">Projects</a>
-          <a href="#publications">Publications</a>
-          <a href="#experience">Achievements</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </header>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samyak Chakrabarty</title>
+<meta name="description" content="Samyak Chakrabarty, PhD student in Electrical and Computer Engineering at UCLA: memory design, compute-in-memory and hardware accelerators for machine learning.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-      <main id="top">
-        <section class="hero">
-          <div class="hero-copy">
-            <div class="hero-main">
-              <div class="hero-text">
-                <p class="eyebrow" id="hero-role">PhD Student</p>
-                <h1 id="hero-name">Your Name</h1>
-                <p class="hero-summary" id="hero-summary">
-                  Researcher working on a concise statement of your area, methods,
-                  and impact.
-                </p>
-                <p class="data-status" id="data-status" hidden></p>
-                <div class="hero-actions" id="hero-actions"></div>
-              </div>
-              <div class="hero-media">
-                <div class="hero-portrait-shell">
-                  <img
-                    class="hero-portrait"
-                    id="hero-portrait"
-                    src="data/images/headshot.jpeg"
-                    alt="Portrait of Samyak Chakrabarty"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+<header>
+  <img class="portrait" src="assets/headshot.jpeg" alt="Portrait of Samyak Chakrabarty" width="140" height="140">
+  <h1>Samyak Chakrabarty</h1>
+  <p class="role">PhD Student, Electrical and Computer Engineering, UCLA</p>
+  <p>I am a 3rd Year PhD student under Prof. Sudhakar Pamarti, SP&amp;CE Lab, UCLA, working on Memory design, Compute-in-Memory (CiM) and Hardware accelerators for Machine learning.</p>
+  <p class="links">
+    <a href="assets/CV_digital(4).pdf">Download CV</a> ·
+    <a href="https://scholar.google.com/citations?user=0y-Dyq0AAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a> ·
+    <a href="https://www.linkedin.com/in/csamyak/">LinkedIn</a> ·
+    <a href="https://github.com/skcy2001">GitHub</a>
+  </p>
+</header>
 
-        <section class="section two-column" id="about">
-          <div>
-            <p class="section-kicker">About</p>
-            <h2>Academic profile</h2>
-          </div>
-          <div class="rich-text" id="about-content"></div>
-        </section>
+<main>
 
-        <section class="section" id="research">
-          <div class="section-heading">
-            <div>
-              <p class="section-kicker">Projects</p>
-              <h2>Selected projects</h2>
-            </div>
-          </div>
-          <div class="project-list" id="research-grid"></div>
-        </section>
+<section id="about">
+  <h2>About</h2>
+  <p>I am currently pursuing an MS/PhD in Electrical and Computer Engineering at UCLA under Prof. Sudhakar Pamarti. My current research focuses on compute-in-memory systems, memory design, mixed-signal hardware, and accelerator architectures for machine learning.</p>
+  <p>I received my undergraduate degree in Electronics and Electrical Communication Engineering from IIT Kharagpur, where I built a strong foundation in circuits, systems, signal processing, and VLSI. During my undergraduate years, I worked on diverse hardware-design problems, including charge-trap flash device modeling, oscillator and clocking circuits, and FPGA-based accelerator design, with research experiences at IIT Bombay and the University of British Columbia.</p>
+  <p>My broader interest lies in building efficient intelligent hardware by connecting innovations across devices, circuits, and architectures, and turning them into practical systems that deliver gains in density, speed, and energy efficiency.</p>
+</section>
 
-        <section class="section" id="publications">
-          <div class="section-heading">
-            <div>
-              <p class="section-kicker">Papers</p>
-              <h2>Selected publications</h2>
-            </div>
-          </div>
-          <div class="publication-list" id="publication-list"></div>
-        </section>
+<section id="projects">
+  <h2>Projects</h2>
 
-        <section class="section two-column" id="experience">
-          <div>
-            <p class="section-kicker">Achievements</p>
-            <h2>Awards and recognitions</h2>
-          </div>
-          <div class="timeline" id="timeline"></div>
-        </section>
+  <article>
+    <h3>NVM-Based Rewritable CiM Using Per-Cell CTT DAC</h3>
+    <p class="meta">Oct 2025-Feb 2026 · Prof. Sudhakar Pamarti · UCLA · Master's Thesis</p>
+    <p>Master's thesis at UCLA on a rewritable non-volatile compute-in-memory macro using a per-cell charge-trap-transistor DAC.</p>
+    <ul>
+      <li>Proposed a novel DRAM-based bit-cell architecture that improves compute density, accuracy, and energy efficiency.</li>
+      <li>Designed circuit schematics and layouts, and ran Cadence Virtuoso simulations for power, area, and linearity across process corners.</li>
+      <li>Co-developed a system-level integration flow to evaluate accuracy, throughput, power, and hardware-software tradeoffs.</li>
+    </ul>
+  </article>
 
-        <section class="section contact-section" id="contact">
-          <div>
-            <p class="section-kicker">Contact</p>
-            <h2>Get in touch</h2>
-            <p id="contact-note">
-              Add your preferred contact details, lab affiliation, and office
-              location.
-            </p>
-          </div>
-          <div class="contact-card">
-            <dl id="contact-list"></dl>
-          </div>
-        </section>
-      </main>
-    </div>
+  <article>
+    <h3>CiM Hardware Accelerator for ResNet-18 in GF22FDSOI</h3>
+    <p class="meta">Sep 2023-Present · Prof. Sudhakar Pamarti · UCLA · DARPA Sponsored</p>
+    <p>DARPA-sponsored compute-in-memory accelerator project in GlobalFoundries 22nm.</p>
+    <ul>
+      <li>Developed RTL architecture and digital plus mixed-signal verification for interfacing with an analog compute-in-memory macro.</li>
+      <li>Designed a compact memory layout achieving 18 Mb/mm<sup>2</sup> weight density and proposed system-level optimizations for accuracy and throughput.</li>
+      <li>Automated the RTL-to-GDSII flow, integrated multiple IPs, and achieved timing closure at 1 GHz for successful silicon tapeout.</li>
+    </ul>
+  </article>
 
-    <script type="module" src="js/main.js?v=18"></script>
-  </body>
+  <article>
+    <h3>A Light FPGA-based Accelerator for ANN Training</h3>
+    <p class="meta">Aug 2022-Apr 2023 · Prof. Anindya Sundar Dhar · IIT Kharagpur · Bachelor's Thesis</p>
+    <p>Bachelor's thesis on low-energy FPGA acceleration for neural-network training.</p>
+    <ul>
+      <li>Designed a low-energy hardware accelerator on FPGA in SystemVerilog and evaluated timing and power using Vivado.</li>
+      <li>Used SIMD, instruction pipelining, and parallelism to build a full training-oriented processor architecture.</li>
+      <li>Achieved about 60% area reduction and 2x speedup while maintaining 95.18% accuracy on MNIST.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Intuitive Design and Analysis Method for MPROs</h3>
+    <p class="meta">May 2022-Aug 2022 · Prof. Sudip Shekhar · University of British Columbia · Summer Internship</p>
+    <p>Summer internship project on multipath ring oscillators and oscillator classification.</p>
+    <ul>
+      <li>Simulated multipath ring oscillators in Cadence Virtuoso and developed a classification method based on ring and wiring modes.</li>
+      <li>Performed time-domain, frequency-domain, phase-noise, and mismatch analyses in Cadence.</li>
+      <li>Validated the methodology using post-layout simulations and silicon measurements on a TSMC 65nm test chip.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h3>Vt-Degradation Effect of Charge Trap Flash and Impact on ANN Training</h3>
+    <p class="meta">May 2021-Dec 2021 · Prof. Udayan Ganguly · IIT Bombay · Internship</p>
+    <p>Internship project on charge-trap flash modeling for analog neural-network training.</p>
+    <ul>
+      <li>Developed a MATLAB model of charge-trap flash for resistive processing units based on experimental data under stochastic pulse trains.</li>
+      <li>Analyzed the impact of Vt degradation and other non-idealities on ANN training to determine suitable pulse width and height.</li>
+      <li>Built a SPICE model of the CTF transistor and its program/erase behavior using dependent sources and capacitors.</li>
+    </ul>
+  </article>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <p>Full list on <a href="https://scholar.google.com/citations?user=0y-Dyq0AAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>.</p>
+  <ol class="pubs">
+    <li>
+      <a href="https://doi.org/10.1109/JXCDC.2026.3680497">PERCEL: A Rewritable NVM CIM Incorporating a CTT-Based Per-Cell DAC</a>.
+      S. Chakrabarty, V. Jacob, M. Zeinali, G. Karfakis, S. Qiao, Z. Guo, P. Gupta, S. Iyer, S. Pamarti.
+      <i>IEEE JxCDC</i>, 2026. [<a href="https://doi.org/10.1109/JXCDC.2026.3680497">DOI</a>]
+      <p class="meta">Compute-in-Memory · Non-Volatile Memory · Per-Cell DAC · CTT</p>
+      <details><summary>Abstract</summary><p>PERCEL is a rewritable non-volatile compute-in-memory macro in which each cell embeds a charge-trap-transistor-based DAC. The design targets higher compute density, accuracy, and energy efficiency, and was verified through circuit schematics and layout with Cadence Virtuoso simulations of power, area, and linearity across process corners, alongside a system-level integration flow evaluating accuracy, throughput, and hardware-software tradeoffs.</p></details>
+    </li>
+    <li>
+      <a href="https://arxiv.org/abs/2602.12480">MXFormer: A Microscaling Floating Point Charge-Trap Transistor Compute-in-Memory Transformer Accelerator</a>.
+      G. Karfakis, S. Chakrabarty, V. Jacob, S. Qiao, S. Iyer, S. Pamarti, P. Gupta.
+      <i>MICRO (Under Review)</i>, 2026. [<a href="https://arxiv.org/abs/2602.12480">arXiv</a>]
+      <p class="meta">Transformer · Compute-in-Memory · MXFP4</p>
+      <details><summary>Abstract</summary><p>MXFormer is a hybrid, weight-stationary transformer accelerator that uses ultra-dense charge-trap-transistor compute-in-memory arrays with MXFP4 microscaling floating point to keep hundreds of millions of parameters on chip. By combining analog CTT arrays for static-weight layers with digital units for attention and normalization, it improves compute density and energy efficiency while preserving near-digital accuracy without retraining.</p></details>
+    </li>
+    <li>
+      An Energy and Area-Efficient 8b 300MS/s SAR ADC with Charge Trap Transistor-Based Calibrated DAC.
+      M. Zeinali, V. Jacob, S. Chakrabarty, S. Pamarti.
+      <i>JSSC (Submitted)</i>, 2026.
+      <p class="meta">SAR ADC · Charge-Trap Transistor · Calibrated DAC · Mixed-Signal</p>
+      <details><summary>Abstract</summary><p>An 8-bit 300 MS/s successive-approximation ADC whose DAC is built from calibrated charge-trap transistors, targeting reduced energy and area compared with conventional capacitive DAC implementations.</p></details>
+    </li>
+    <li>
+      Back-gate Mediated VTH Mismatch Reduction to Enable 6-bit Precision in FD-SOI Charge-Trap Transistor.
+      S. Qiao, S. Wang, J. Zhu, Z. Guo, M. Zeinali, V. Jacob, S. Chakrabarty, B. Vaisband, S. Iyer, S. Pamarti.
+      <i>GOMACTech</i>, 2025.
+      <p class="meta">CTT · Analog Compute-in-Memory · FD-SOI · Back-Gate Charge Trapping</p>
+      <details><summary>Abstract</summary><p>This paper presents a method to reduce intrinsic VTH mismatch in charge-trap transistors by inducing charge trapping near the interface between the ultra-thin silicon channel and the buried oxide in FD-SOI technology, independent of conventional trapping in the high-k gate dielectric. The technique reduces VTH variation by more than 3x, enables 5-bit programmability in the subthreshold region for area-efficient analog compute-in-memory, and can be extended to mismatch reduction in circuits such as sense amplifiers and SRAMs.</p></details>
+    </li>
+    <li>
+      <a href="https://iopscience.iop.org/article/10.1088/1361-6641/aceea6">Non-ideal Program-Time Conservation in Charge Trap Flash for Deep Learning</a>.
+      S. Shrivastava, V. Saraswat, G. Dash, S. Chakrabarty, U. Ganguly.
+      <i>Semicond. Sci. Technol.</i>, 2023. [<a href="https://iopscience.iop.org/article/10.1088/1361-6641/aceea6">Publisher</a>]
+      <p class="meta">Charge-Trap Flash · Analog Synapse · Deep Learning · Device Modeling</p>
+      <details><summary>Abstract</summary><p>A study of non-ideal program-time conservation in charge-trap flash devices and its consequences for using them as analog synapses in deep-learning training, grounded in measured device behaviour under pulsed programming.</p></details>
+    </li>
+  </ol>
+</section>
+
+<section id="awards">
+  <h2>Awards and recognitions</h2>
+  <dl class="awards">
+    <dt>Jun 2026</dt>
+    <dd><b>Qualcomm Innovation Fellowship, North America.</b> Selected for the Qualcomm Innovation Fellowship among 600+ participants across North America.</dd>
+    <dt>May 2026</dt>
+    <dd><b>Best Masters Thesis (Gold), UCLA ECE.</b> Awarded Gold for the best master's thesis in the UCLA ECE graduating batch.</dd>
+    <dt>Nov 2025</dt>
+    <dd><b>Best Poster, IBM AI Symposium.</b> Received Best Poster among 150+ student posters.</dd>
+    <dt>Sep 2023</dt>
+    <dd><b>Best B.Tech Project Work, IIT Kharagpur.</b> Recognized among 200+ students in ECE for best undergraduate project work.</dd>
+    <dt>Apr 2023</dt>
+    <dd><b>Department Fellowship, UCLA ECE.</b> Recipient of the department fellowship among 300+ students in ECE at UCLA.</dd>
+    <dt>Mar 2022</dt>
+    <dd><b>DAAD WISE and MITACS Fellowships.</b> Received funded international research fellowships, including MITACS at the University of British Columbia and DAAD WISE.</dd>
+  </dl>
+</section>
+
+<section id="cv">
+  <h2>CV</h2>
+  <p><a href="assets/CV_digital(4).pdf">Download my latest CV</a> for a full list of projects, publications, awards, coursework, and technical experience.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>For research collaborations, academic inquiries, or internship opportunities, email is the best way to reach me.</p>
+  <dl class="contact">
+    <dt>Email</dt><dd><a href="mailto:csamyak@ucla.edu">csamyak@ucla.edu</a></dd>
+    <dt>Location</dt><dd>Electrical and Computer Engineering Department, UCLA, Los Angeles, CA 90095</dd>
+    <dt>Phone</dt><dd><a href="tel:+19494470327">+1 (949) 447-0327</a></dd>
+    <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/csamyak/">linkedin.com/in/csamyak</a></dd>
+  </dl>
+</section>
+
+</main>
+
+</body>
 </html>
