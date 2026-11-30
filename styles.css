@@ -69,8 +69,8 @@ main > * + * { margin-top: var(--line); }
 main::after { content: ""; display: block; clear: both; }
 
 /* Projects, publications, awards: one shared bulleted list.
-   Title (bold) and subtitle (bold italic) sit together; the rest
-   of the entry follows half a line below. */
+   Title (bold) and subtitle (italic) sit together; the rest of the
+   entry follows half a line below (no gap on publications). */
 
 .entries { list-style: none; padding: 0; }
 .entries > li { position: relative; padding-left: var(--line); }
@@ -78,7 +78,8 @@ main::after { content: ""; display: block; clear: both; }
 .entries > li::before { content: ""; position: absolute; left: 0.2rem; top: 0.55em; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--ink); }
 .entries > li + li::before { top: calc(var(--line) + 0.55em); }
 .entries > li > * + * { margin-top: calc(var(--line) / 2); }
-.entries > li > h3 + .meta { margin-top: 0; font-weight: bold; font-style: italic; }
+.entries > li > h3 + .meta { margin-top: 0; }
+.tight > li > * + * { margin-top: 0; }
 .meta { font-style: italic; }
 .entries ul { padding-left: var(--line); }
 .entries ul li + li { margin-top: 0.25rem; }
