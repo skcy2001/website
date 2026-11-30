@@ -4,8 +4,9 @@ Personal academic homepage for GitHub Pages. Plain HTML and CSS: no JavaScript, 
 
 ## Files
 
-- `index.html`: all of the page content, written directly as HTML
-- `styles.css`: the whole stylesheet (one text column, system serif fonts, print styles)
+- `index.html`: home page (photo, summary, about, CV link)
+- `projects.html`, `publications.html`, `awards.html`, `contact.html`: one page per section
+- `styles.css`: the whole stylesheet (blue sidebar, text column, phone layout, print styles)
 - `assets/headshot.jpeg`: portrait shown in the header
 - `assets/CV_digital(4).pdf`: the CV linked from the page
 - `.github/workflows/pages.yml`: deploys the site to GitHub Pages on every push to `main`
@@ -13,9 +14,11 @@ Personal academic homepage for GitHub Pages. Plain HTML and CSS: no JavaScript, 
 
 ## Editing
 
-Edit `index.html` directly. Each section (About, Projects, Publications, Awards and recognitions, CV, Contact) is a `<section>` with plain headings, paragraphs and lists, so adding a project or paper means copying the block above it and changing the text.
+Edit the HTML files directly. Content is plain headings, paragraphs and lists, so adding a project or paper means copying the block above it and changing the text.
 
-To replace the CV, put the new PDF in `assets/` and update the two links to it in `index.html` (search for `.pdf`).
+The sidebar is repeated at the top of every page. To add or rename a page, update the sidebar in all five files and mark the current page's link with `aria-current="page"`.
+
+To replace the CV, put the new PDF in `assets/` and update its links (search all HTML files for `.pdf`).
 
 ## Local preview
 
