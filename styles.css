@@ -51,6 +51,12 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .sidebar a { text-decoration: none; }
 .sidebar a:hover { text-decoration: underline; }
 .sidebar ul { list-style: none; padding: 0; }
+.ucla-logo {
+  display: block;
+  width: 7rem;
+  margin-bottom: var(--line);
+}
+.ucla-logo img { display: block; width: 100%; height: auto; }
 .name { display: block; font-weight: bold; }
 .tagline { margin-bottom: var(--line); }
 
