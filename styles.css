@@ -51,12 +51,14 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .sidebar a { text-decoration: none; }
 .sidebar a:hover { text-decoration: underline; }
 .sidebar ul { list-style: none; padding: 0; }
+/* Logo is exactly one line tall; width/height on the <img> reserve
+   its space before the SVG loads, so it never jumps in size. */
 .ucla-logo {
   display: block;
-  width: 7rem;
-  margin-bottom: var(--line);
+  width: max-content;
+  margin-bottom: calc(var(--line) / 2);
 }
-.ucla-logo img { display: block; width: 100%; height: auto; }
+.ucla-logo img { display: block; width: auto; height: var(--line); }
 .name { display: block; font-weight: bold; }
 .tagline { margin-bottom: var(--line); }
 
@@ -100,8 +102,15 @@ dl { display: grid; grid-template-columns: 6.5rem 1fr; gap: calc(var(--line) / 2
 
 @media (max-width: 760px) {
   body { display: block; }
-  .sidebar { position: static; height: auto; padding: 1rem 1rem 0.75rem; }
-  .tagline { margin-bottom: 0.5rem; }
+  /* Name and tagline on the left, logo on the right;
+     nav and links run full width underneath. */
+  .sidebar { position: static; height: auto; padding: 1rem 1rem 0.75rem;
+             display: grid; grid-template-columns: 1fr auto; column-gap: 0.75rem; align-items: center; }
+  .ucla-logo { grid-column: 2; grid-row: 1 / span 2; margin-bottom: 0; }
+  .name, .tagline { grid-column: 1; }
+  .tagline { margin-bottom: 0; }
+  .sidebar nav, .sidebar .elsewhere { grid-column: 1 / -1; }
+  .sidebar nav { margin-top: 0.5rem; }
   .sidebar nav ul, .sidebar .elsewhere { display: flex; flex-wrap: wrap; gap: 0 1rem; }
   .sidebar nav a { padding: 0.25rem 0; border-left: 0; border-bottom: 3px solid transparent; }
   .sidebar nav a[aria-current="page"] { border-bottom-color: var(--gold); }
