@@ -52,15 +52,11 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .sidebar a:hover { text-decoration: underline; }
 .sidebar ul { list-style: none; padding: 0; }
 .ucla-logo {
-  display: inline-block;
+  display: block;
+  width: 7rem;
   margin-bottom: var(--line);
-  color: #fff;
-  font-family: "Arial Black", Arial, sans-serif;
-  font-size: 2rem;
-  font-weight: 900;
-  letter-spacing: -0.08em;
-  line-height: 1;
 }
+.ucla-logo img { display: block; width: 100%; height: auto; }
 .name { display: block; font-weight: bold; }
 .tagline { margin-bottom: var(--line); }
 
