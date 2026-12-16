@@ -102,10 +102,13 @@ details p { margin-top: calc(var(--line) / 2); }
 .course-list li, .award-list li, .course-projects details { border-top: 1px solid var(--rule); }
 .course-list li { padding: 0.5rem 0; }
 .course-list p b, .course-projects summary span, .award-list time { font-weight: normal; color: var(--blue); }
-.course-projects summary { font-style: normal; padding: 0.5rem 0; }
+.course-projects summary { font-style: normal; padding: 0.5rem 0; margin-left: 1.1rem; list-style-position: outside; }
 .course-projects summary::marker { color: var(--blue); }
 .course-projects summary:hover b { text-decoration: underline; }
-.course-projects summary span { white-space: nowrap; }
+.course-projects summary span { display: inline-block; margin-left: 0.4rem; }
+@media (max-width: 38rem) {
+  .course-projects summary span { display: block; margin-left: 0; }
+}
 .course-projects p { margin: 0 0 0.25rem 1.25rem; }
 .course-projects details[open] { padding-bottom: 0.5rem; }
 .award-list li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0.75rem; padding: 0.75rem 0; }
