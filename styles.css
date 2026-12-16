@@ -1,6 +1,5 @@
 /* Plain HTML pages: a blue sidebar on the left, text on the right.
-   One font, one size. Hierarchy comes only from bold, italics and
-   underlined links. Spacing uses a single unit: one line (1.5rem). */
+   One font and size, with a 1.5rem baseline. */
 
 :root {
   --blue: #1d4f7c;      /* sidebar background */
@@ -76,7 +75,7 @@ main > * + * { margin-top: var(--line); }
 .portrait { float: right; width: 160px; height: 160px; object-fit: cover; margin: 0 0 var(--line) var(--line); }
 main::after { content: ""; display: block; clear: both; }
 
-/* Projects, publications, awards: one shared bulleted list.
+/* Projects and publications: one shared bulleted list.
    Title (bold) and subtitle (italic) sit together; the rest of the
    entry follows half a line below (no gap on publications). */
 
@@ -94,6 +93,26 @@ main::after { content: ""; display: block; clear: both; }
 .entries ul li + li { margin-top: 0.25rem; }
 summary { cursor: pointer; font-style: italic; }
 details p { margin-top: calc(var(--line) / 2); }
+
+/* Coursework and awards */
+.coursework { max-width: 50rem; }
+.coursework h2 { color: var(--blue); }
+.course-list, .award-list { list-style: none; padding: 0; }
+.course-list, .course-projects, .award-list { margin-top: 0.5rem; }
+.course-list li, .award-list li, .course-projects details { border-top: 1px solid var(--rule); }
+.course-list li { padding: 0.5rem 0; }
+.course-list p b, .course-projects summary span, .award-list time { font-weight: normal; color: var(--blue); }
+.course-projects summary { font-style: normal; padding: 0.5rem 0; }
+.course-projects summary::marker { color: var(--blue); }
+.course-projects summary:hover b { text-decoration: underline; }
+.course-projects summary span { white-space: nowrap; }
+.course-projects p { margin: 0 0 0.25rem 1.25rem; }
+.course-projects details[open] { padding-bottom: 0.5rem; }
+.award-list li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0.75rem; padding: 0.75rem 0; }
+.award-list time { font-variant-numeric: tabular-nums; }
+@media (max-width: 32rem) {
+  .award-list li { grid-template-columns: 1fr; gap: 0; }
+}
 
 /* Contact: label column on the left */
 
